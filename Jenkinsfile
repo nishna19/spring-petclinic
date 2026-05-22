@@ -11,19 +11,19 @@ pipeline {
 
         stage('Build') {
             steps {
-                bat 'mvnw.cmd clean compile'
+                sh './mvnw clean compile'
             }
         }
 
         stage('Test') {
             steps {
-                bat 'mvnw.cmd test'
+                sh './mvnw test'
             }
         }
 
         stage('Package') {
             steps {
-                bat 'mvnw.cmd clean package'
+                sh './mvnw clean package'
             }
         }
     }
